@@ -1,0 +1,22 @@
+Source: libminecraft-file
+Section: libdevel
+Priority: optional
+Maintainer: chrisalex82 <pro.chrisalex@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/kbinani/libminecraft-file
+Rules-Requires-Root: no
+
+Package: libminecraft-file-dev
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+         zlib1g-dev,
+         libdeflate-dev,
+         liblz4-dev,
+         libicu-dev,
+         libxxhash-dev,
+         libleveldb-stdfs-dev
+Description: Header-only Minecraft region and NBT file parser
+ C++ header-only library by kbinani for reading and writing Minecraft
+ Java and Bedrock region (.mca), NBT, and level files.

@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	@echo "Header-only library: skipping configure"
+
+override_dh_auto_build:
+	@echo "Header-only library: skipping build"
+
+override_dh_auto_test:
+	@echo "Header-only library: skipping test"

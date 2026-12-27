@@ -1,0 +1,3 @@
+include/* usr/include/
+CMakeLists.txt usr/share/libminecraft-file/
+include usr/share/libminecraft-file/
